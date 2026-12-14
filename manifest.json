@@ -1,8 +1,8 @@
 {
   "id": "./toan-cc-70-chuan-thay-v3",
-  "name": "Toán Cao Cấp — 70 Câu Chuẩn Thầy",
+  "name": "Toán Cao Cấp — 70 Câu Chuẩn Thầy (Thi 90p)",
   "short_name": "Toán CC 70",
-  "description": "Web game ôn thi Toán Cao Cấp (45 câu của Thầy + 25 câu mới luyện tay = 70 câu) chuẩn từng bước kèm lời dẫn, chạy offline.",
+  "description": "Web game ôn thi Toán Cao Cấp (45 câu Thầy + 25 câu mới), font Times New Roman, số mũ rõ nét, đồng hồ thi thử 90 phút.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toan-cc-70-chuan-thay-v3';
+const CACHE_NAME = 'toan-cc-70-chuan-thay-v4';
 const ASSETS = [
   './',
   './index.html',
