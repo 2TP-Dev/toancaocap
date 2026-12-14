@@ -1,23 +1,23 @@
 {
-  "id": "toan-cao-cap-pwa-2tp-2026",
-  "name": "Ôn Thi Toán Cao Cấp - 70 Bài Tập",
-  "short_name": "Toán CC",
-  "description": "Web game ôn thi Toán cao cấp chuẩn 5 dạng: Giải tập lật đáp án (45 đề gốc + 25 luyện thêm), Phản xạ bẫy công thức, Thi thử 5 câu và Sổ tay.",
+  "id": "./toan-cc-70-chuan-thay-v3",
+  "name": "Toán Cao Cấp — 70 Câu Chuẩn Thầy",
+  "short_name": "Toán CC 70",
+  "description": "Web game ôn thi Toán Cao Cấp (45 câu của Thầy + 25 câu mới luyện tay = 70 câu) chuẩn từng bước kèm lời dẫn, chạy offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#064e3b",
-  "theme_color": "#047857",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
